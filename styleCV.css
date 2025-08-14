@@ -1,0 +1,137 @@
+/* Define global variables */
+:root {
+    --primary: #982edf;
+    --secondary: #c3a0f8;
+    --accent: #ffee07;
+    --text: #000;
+    --border: #000;
+    --font-size-small: 0.9rem;
+    --font-size-medium: 1rem;
+    --font-size-large: 1.5rem;
+    --font-family: 'Baby Doll', cursive;
+}
+
+/* Load custom font */
+@font-face {
+    font-family: 'Baby Doll';
+    src: url('fonts/Baby Doll.ttf') format('truetype');
+}
+
+/* Body styling */
+body {
+    background-color: var(--secondary);
+    padding: 10px;
+    margin: 15px;
+    font-family: var(--font-family);
+    color: var(--text);
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header h1 {
+    border: 2px solid var(--border);
+    border-radius: 410px;
+    box-shadow: 4px 4px;
+    font-weight: 400;
+    color: var(--primary);
+    background-color: var(--accent);
+    padding: 10px 20px;
+}
+
+/* Section headings */
+h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: var(--font-size-large);
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 4px 4px var(--primary);
+    background-color: var(--accent);
+    padding: 5px 10px;
+}
+
+/* Subheadings */
+h3 {
+    text-align: center;
+    font-size: var(--font-size-medium);
+}
+
+/* H4 with flower bullet */
+h4 {
+    position: relative;
+    display: inline-block; /* so bullet aligns nicely */
+    margin: 8px 0;
+    padding-left: 50px; /* space for the bullet */
+    font-size: var(--font-size-medium);
+}
+
+h4::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;   /* bullet width */
+    height: 30px;  /* bullet height */
+    background-image: url('images/GroovyChickFlower.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/* Lists inside sections (skills, self-learning) */
+ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 5px 0 20px 0;
+    text-align: center;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+
+/* Masters section styling matches education */
+#masters-wrapper h4 {
+    position: relative;
+    display: inline-block;
+    margin: 8px 0;
+    padding-left: 50px; /* space for the flower bullet */
+    font-size: var(--font-size-medium);
+}
+
+#masters-wrapper h4::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    background-image: url('images/GroovyChickFlower.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+
+/* Images in header or sections */
+.header img {
+    display: block;
+}
+
+/* Paragraphs */
+p {
+    text-align: center;
+    margin: 5px 0 15px 0;
+}
+
+/* Optional: make sections visually distinct */
+section {
+    margin-bottom: 30px;
+}
